@@ -4,7 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="favicon.svg" />
 <title>Rafarujo — Links</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,11 +62,11 @@
   /* hero */
   .hero{text-align:left}
   .avatar{
-    width:56px;height:56px;border-radius:16px;background:var(--green);color:#06110a;
-    display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;font-size:20px;letter-spacing:-.02em;
-    margin-bottom:14px;border:1px solid rgba(0,0,0,.08)
+    width:56px;height:56px;border-radius:16px;background:#06110a;
+    display:grid;place-items:center;padding:9px;
+    margin-bottom:14px;border:1px solid var(--line)
   }
-  @media(prefers-color-scheme:light){.avatar{color:#fff}}
+  .avatar img{width:100%;height:100%;display:block}
   .handle{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:700;margin:0 0 8px}
   h1{
     font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:-.04em;line-height:.9;
@@ -161,7 +162,7 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <div class="avatar" aria-hidden="true">R_</div>
+    <div class="avatar"><img src="logo.svg" alt="Logo Rafarujo" width="38" height="38" /></div>
     <p class="handle">@rafarujo.dev — Búzios / RJ</p>
     <h1>Rafarujo<span>_</span></h1>
     <p class="tagline"><strong>UI/UX • 3D • Motion • VFX</strong><br>Interfaces e mundos 3D para marcas e negócios.</p>
